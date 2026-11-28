@@ -7,7 +7,7 @@
 | | |
 | --- | --- |
 | **Colaboradores** | [@arthurtoast](https://github.com/arthurtoast) · [@data584](https://github.com/data584) |
-| **Estado** | Sprint 3 (pulido, pruebas y modelo de negocio) |
+| **Estado** | Producto final (Sprint 3 cerrado) |
 | **Backlog** | [Issues](../../issues) · Project "Cupo — Backlog" |
 | **En línea** | https://cupo-neon.vercel.app |
 
@@ -194,6 +194,7 @@ La cita guarda una copia de los datos del cliente porque el cliente no tiene cue
 | `npx supabase test db` | pgTAP: esquema, RLS, Storage y funciones de la base | Sí |
 | `npm run test:integracion` | Flujo de un visitante por la API pública: ver horarios, reservar, choque de horario, cancelar con el enlace | Sí, con la semilla |
 | `npm run test:concurrencia` | 20 reservas simultáneas del mismo horario: solo una gana | Sí, con la semilla y `psql` |
+| `npm run test:e2e` | Playwright en escritorio y celular: registro, reserva sin cuenta y la cita en la agenda | Sí, con la semilla y la app compilada |
 
 Para las tres últimas: `npx supabase start` y `npx supabase db reset`. El CI corre todas en cada PR: `lint-y-build` con lo que no necesita base, y `base-de-datos` levanta Supabase en GitHub Actions para el resto.
 
